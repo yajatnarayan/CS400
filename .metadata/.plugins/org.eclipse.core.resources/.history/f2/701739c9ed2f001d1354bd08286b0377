@@ -1,0 +1,12 @@
+import java.util.Scanner;
+
+public class tester {
+   public static void main(String [] args) {
+      int num;
+      System.out.print("The dog has\na\nbone.");
+      System.out.print("This is a short Java" + "program.\n");
+      System.out.println("The sum is " + (5+3) + ".");
+      System.out.println("The sum is \" + (5+3) + \".");
+   }
+}
+

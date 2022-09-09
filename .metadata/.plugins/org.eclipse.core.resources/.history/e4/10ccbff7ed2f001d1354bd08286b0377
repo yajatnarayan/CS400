@@ -1,0 +1,9 @@
+import java.util.Scanner;
+
+public class tester {
+   public static void main(String [] args) {
+      int num;
+      System.out.print("7 and 3 = " + 7 + 3);
+   }
+}
+

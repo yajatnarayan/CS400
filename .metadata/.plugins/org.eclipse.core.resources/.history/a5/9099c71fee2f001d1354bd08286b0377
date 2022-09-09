@@ -1,0 +1,12 @@
+import java.util.Scanner;
+
+public class tester {
+   public static void main(String [] args) {
+      int num;
+      System.out.print("a");
+      System.out.println("b");
+      System.out.println("c");
+      System.out.print("d\n");
+   }
+}
+
