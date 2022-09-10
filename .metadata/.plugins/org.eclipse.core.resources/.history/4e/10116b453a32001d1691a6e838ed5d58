@@ -1,0 +1,23 @@
+
+
+import java.util.Scanner; 
+import java.lang.Math;
+
+public class tester {
+   public static void main(String[] args) {
+      Scanner scnr = new Scanner(System.in);
+      int userNum = 0;
+
+      System.out.println("Enter integer:");
+      userNum = scnr.nextInt();
+      int userNumSquared = (int) Math.pow(userNum, 2);
+      int userNumCubed = (int) Math.pow(userNum, 3);
+      int sum = userNumSquared + userNumCubed;
+
+      System.out.println("You entered: " + userNum);
+      System.out.println(userNum + " squared is" + userNumSquared);
+      System.out.println(userNum + " cubed is" + userNumCubed);
+      System.out.println(userNum + " square + " + userNum + " cubed is " + sum);
+      return;
+   }
+}
