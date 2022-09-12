@@ -1,0 +1,13 @@
+import java.util.Scanner;
+import java.lang.Math;
+
+public class tester {
+   public static void main(String[] args) {
+      Scanner scnr = new Scanner(System.in);
+
+      int x = (int) 9.0;
+      int z = (int) Math.pow(Math.sqrt(x) + Math.sqrt(x), 2.0);
+      
+      System.out.print(z);
+   }
+}

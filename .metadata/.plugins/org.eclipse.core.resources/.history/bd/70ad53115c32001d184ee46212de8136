@@ -1,0 +1,10 @@
+import java.util.Scanner;
+import java.lang.Math;
+
+public class tester {
+   public static void main(String[] args) {
+      Scanner scnr = new Scanner(System.in);
+
+      int z = (int) Math.pow(2.0, Math.pow(2.0, 3.0));
+   }
+}
