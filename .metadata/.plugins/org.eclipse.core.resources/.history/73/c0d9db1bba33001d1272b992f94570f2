@@ -1,0 +1,15 @@
+import java.util.Scanner;
+import java.lang.Math;
+
+public class tester {
+   public static void main(String[] args) {
+      Scanner scnr = new Scanner(System.in);
+
+      double b;
+      double c;
+      double d;
+      b = c = d = (double)(4/8);
+      
+      System.out.print(b);
+   }
+}

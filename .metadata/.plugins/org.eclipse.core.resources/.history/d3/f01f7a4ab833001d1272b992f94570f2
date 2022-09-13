@@ -1,0 +1,14 @@
+import java.util.Scanner;
+import java.lang.Math;
+
+public class tester {
+   public static void main(String[] args) {
+      Scanner scnr = new Scanner(System.in);
+
+      int b = 1;
+      int c;
+      c = b + (b = 2);
+      
+      System.out.print(c);
+   }
+}
