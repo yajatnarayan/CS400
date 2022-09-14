@@ -1,0 +1,16 @@
+import java.util.Scanner;
+
+public class printName{
+	public static void main(String[] args) {
+		
+	
+		System.out.println(" y    y   n    n");
+		System.out.println("   y y    n n  n");
+		System.out.println("    y     n  n n");
+		System.out.println("    y     n   nn");
+		System.out.println("    y     n    n");
+		
+		
+		
+	}
+}
