@@ -1,0 +1,13 @@
+import java.util.Scanner;
+
+public class practicemain {
+
+	public static void main(String[] args) {
+		String note = "Minsub\n22\nCS";
+		Scanner input = new Scanner(note);		System.out.println("%" + input.next() + "%");
+		System.out.println("#" + input.nextLine() + "#");		System.out.println("%" + input.nextLine() + "%");    
+		System.out.println(input.nextInt());		System.out.println("%" + input.nextLine() + "%"); 
+		System.out.println("#" + input.nextLine() + "#");
+	}
+
+}

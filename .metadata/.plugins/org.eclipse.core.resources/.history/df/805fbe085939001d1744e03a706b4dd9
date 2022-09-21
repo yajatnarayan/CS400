@@ -1,0 +1,12 @@
+
+public class practicemain {
+
+	public static void main(String[] args) {
+		String abc = "   a b c   ";
+		abc.trim();
+		System.out.println("#" + abc + "#");   //are the spaces printed out or not?
+
+
+	}
+
+}

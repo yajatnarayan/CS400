@@ -1,0 +1,16 @@
+import java.util.Scanner;
+
+public class practicemain {
+
+	public static void main(String[] args) {
+		String note = "14 23.0 \n\nhello\n cs200";
+		Scanner input = new Scanner(note);
+		System.out.println("$" + input.next() + "$");       
+
+		System.out.println("$" + input.nextLine() + "$");   
+
+
+		System.out.println("$" + input.nextLine() + "$");  
+	}
+
+}

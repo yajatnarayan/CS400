@@ -1,0 +1,21 @@
+
+public class triangleArea {
+	
+	private double height;
+	private double base;
+	
+	public triangleArea(double base, double height) {
+		this.height = height;
+		this.base = base;
+	}
+	public double calculateArea() {
+		double area = (base*height)*0.5;
+		return area;
+	}
+	
+	 public static void main (String [] args) {
+		 triangleArea a = new triangleArea(5.0, 4.0);
+		 System.out.print(a.calculateArea());
+	 }
+	
+}

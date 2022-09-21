@@ -1,0 +1,12 @@
+
+public class practicemain {
+
+	public static void main(String[] args) {
+		String abc = "a b c";
+		abc = abc.trim();
+		System.out.println(abc.indexOf("1"));   //are the spaces printed out or not?
+
+
+	}
+
+}

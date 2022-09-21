@@ -1,0 +1,13 @@
+import java.util.Scanner;
+
+public class practicemain {
+
+	public static void main(String[] args) {
+		Scanner input = new Scanner("hello");
+		System.out.print( input.nextInt());
+		System.out.print( input.next());
+		String str = input.nextLine();
+		System.out.println( "#" + str + "#");
+	}
+
+}
