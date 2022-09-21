@@ -1,0 +1,20 @@
+import java.util.Scanner;
+
+public class practicemain {
+	public static void main(String[] args) {
+		int i;
+		i = 4 + 3 * 2; 
+		System.out.print(i);
+		i = 4 + (3 * 2); 
+		System.out.print(i);
+		i = (4 + 3) * 2; 
+		System.out.print(i);
+
+
+	}
+}
+
+
+
+
+

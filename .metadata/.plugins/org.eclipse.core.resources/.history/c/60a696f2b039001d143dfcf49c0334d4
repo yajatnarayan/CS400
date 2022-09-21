@@ -1,0 +1,21 @@
+import java.util.Scanner;
+
+public class CubeSurfaceArea {
+	public static void main(String[] args) {
+		Scanner input = new Scanner(System.in);
+		
+		System.out.print("Enter length of one side of cube: ");
+		double sideLength = input.nextDouble();
+		
+		double area = sideLength * sideLength * 6.0;
+
+		System.out.println("Cube has surface area: " + area);
+		input.close();
+
+	}
+}
+
+
+
+
+

@@ -1,0 +1,18 @@
+import java.util.Scanner;
+
+public class practicemain {
+	public static void main(String[] args) {
+		int i;
+		double answer = 5.0 / 0.0; 
+		
+
+		System.out.print(answer);
+
+
+	}
+}
+
+
+
+
+
