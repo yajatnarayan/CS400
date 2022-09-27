@@ -1,0 +1,21 @@
+import java.util.Scanner;
+
+public class practicemain {
+	public static void main(String[] args) {
+		Scanner input = new Scanner("i 10.2 hello\n");
+		if ( input.hasNextInt()) {
+		    System.out.println( "token" + input.next());
+		} else if ( input.hasNextInt()) {
+		   System.out.println( "int" + input.nextInt());
+		} else {
+		    System.out.println( "double" + input.nextDouble());
+		}
+
+
+	}
+}
+
+
+
+
+
