@@ -1,0 +1,28 @@
+import java.util.Random;
+
+//this program is derived from: http://vanillajava.blogspot.com/2011/10/randomly-no-so-random.html
+//found by Yien Xu and adapted by Jim Williams for this lab
+
+public class practicemain {
+
+	public static void main(String[] args) {
+        Random rand = new Random( -2124354190);
+        String out = "";
+        out += (char)(rand.nextInt(26) + 'b');
+        out += (char)(rand.nextInt(26) + 'a');
+        out += (char)(rand.nextInt(26) + 'a');
+        out += (char)(rand.nextInt(26) + 'a');
+        out += (char)(rand.nextInt(26) + 'a');
+        out += " ";
+
+        rand.setSeed(-2142090074);
+        out += (char)(rand.nextInt(26) + 'a');
+        out += (char)(rand.nextInt(26) + 'a');
+        out += (char)(rand.nextInt(26) + 'a');
+        out += (char)(rand.nextInt(26) + 'a');
+        out += (char)(rand.nextInt(26) + 'a');
+
+        System.out.println( out);
+	}
+
+}
