@@ -1,0 +1,15 @@
+import java.util.Random;
+import java.util.Scanner;
+
+//this program is derived from: http://vanillajava.blogspot.com/2011/10/randomly-no-so-random.html
+//found by Yien Xu and adapted by Jim Williams for this lab
+
+public class practicemain {
+
+	public static void main(String[] args) {
+        Scanner scan = new Scanner("This ,\n and");
+        System.out.println(scan.next());
+        System.out.println(scan.nextLine());
+	}
+
+}
