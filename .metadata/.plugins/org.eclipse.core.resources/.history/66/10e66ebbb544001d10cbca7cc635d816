@@ -1,0 +1,15 @@
+//Contributed by Taylor Mehme
+
+public class practicemain {
+    public static void main(String[] args) {
+    	String[][] array= new String[5][5];
+    	
+    	for (int i = 0; i<array.length; i++) {
+    		System.out.print("\n");
+    		for (int j = 0; j<array[i].length; j++) {
+    			System.out.print(array[i][j]+ " " );
+    		}
+    			
+    	}
+    }
+}
