@@ -1,0 +1,32 @@
+import java.util.*;
+import java.util.Random;
+
+public class practice {
+
+   public static void main(String[] args){
+       Scanner sc = new Scanner(System.in);
+       Random rand = new Random();
+       String ans = "there is grandure";
+       String ans2 = "";
+       int i = 0;
+       int r = 1;
+       int u;
+       char a;
+       
+       while(i < ans.length()) {
+    	   if (rand.nextInt(27) == 27) {
+    		   a = ' ';
+    	   } else {
+    		   a = (char) (rand.nextInt(26) + 'a');
+    	   }
+    	   System.out.println(r);
+    	   r++;
+    	   if (a == ans.charAt(i)) {
+    		   ans2 += a;
+    		   System.out.println(ans2);
+    		   i++;
+    	   }
+       }
+    }
+}
+
