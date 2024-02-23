@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1708716137 source:c:\school\code\c\helloworld\clouds\main.c
+	<stdio.h>
+	<stdlib.h>
+
